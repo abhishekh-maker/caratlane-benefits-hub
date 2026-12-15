@@ -1,0 +1,6 @@
+.clasp.json
+.DS_Store
+node_modules/
+# Never commit exported usage data (contains customer mobile numbers)
+*.csv
+*Usage*Log*
